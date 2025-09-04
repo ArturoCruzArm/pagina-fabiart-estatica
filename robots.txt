@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://foro7.com.mx/sitemap.xml
+Sitemap: https://fabiart.invitados.org/sitemap.xml
 
 # Disallow certain paths
 Disallow: /.claude/

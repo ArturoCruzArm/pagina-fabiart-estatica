@@ -1,5 +1,5 @@
-// Service Worker para Producciones Foro 7
-const CACHE_NAME = 'foro7-v1.0.0';
+// Service Worker para fabiart
+const CACHE_NAME = 'fabiart-v1.0.0';
 const urlsToCache = [
   './',
   './index.html',

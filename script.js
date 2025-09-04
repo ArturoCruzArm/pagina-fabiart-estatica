@@ -3,7 +3,7 @@ let currentImageIndex = 0;
 const lightboxImages = [
     {
         src: 'images/gallery/boda-profesional-leon.jpg',
-        title: 'Boda Profesional León',
+        title: 'Boda Profesional Guanajuato',
         description: 'Capturamos cada momento especial de tu boda con la más alta calidad profesional'
     },
     {
@@ -148,7 +148,7 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
     }
     
     whatsappMessage += `%0A*Mensaje:*%0A${formData.mensaje}%0A%0A`;
-    whatsappMessage += `Mensaje enviado desde www.foro7.com.mx`;
+    whatsappMessage += `Mensaje enviado desde www.fabiart.invitados.org`;
     
     // Abrir WhatsApp
     const whatsappUrl = `https://wa.me/5214779203776?text=${whatsappMessage}`;
@@ -783,7 +783,7 @@ function initChatBot() {
                 <i class="fas fa-robot"></i>
             </div>
             <div class="chat-info">
-                <h4>Asistente Foro 7</h4>
+                <h4>Asistente fabiart</h4>
                 <span class="status">En línea</span>
             </div>
             <button class="chat-toggle" onclick="toggleChat()">
@@ -793,7 +793,7 @@ function initChatBot() {
         <div class="chat-messages" id="chatMessages">
             <div class="message bot-message">
                 <div class="message-content">
-                    ¡Hola! 👋 Soy el asistente virtual de Foro 7. ¿En qué puedo ayudarte?
+                    ¡Hola! 👋 Soy el asistente virtual de fabiart. ¿En qué puedo ayudarte?
                 </div>
                 <div class="message-time">${new Date().toLocaleTimeString('es-MX', {hour: '2-digit', minute:'2-digit'})}</div>
             </div>
@@ -898,7 +898,7 @@ function getBotResponse(message) {
         💌 Invitaciones Digitales: desde $1,500<br>
         <a href="https://wa.me/5214779203776?text=Hola!%20Quiero%20información%20sobre%20precios%20💰" target="_blank">¡Cotiza ahora!</a>`;
     } else if (lowerMessage.includes('portafolio') || lowerMessage.includes('trabajo')) {
-        return `📸 ¡Claro! Puedes ver nuestro portafolio aquí mismo en la galería de fotos, o visitar nuestro Instagram @foro7 para ver trabajos recientes. También tenemos videos en nuestro canal de Vimeo. ¿Te gustaría ver algún tipo específico de evento?`;
+        return `📸 ¡Claro! Puedes ver nuestro portafolio aquí mismo en la galería de fotos, o visitar nuestro Instagram @fabiart para ver trabajos recientes. También tenemos videos en nuestro canal de Vimeo. ¿Te gustaría ver algún tipo específico de evento?`;
     } else {
         return `Gracias por tu mensaje 😊 Para una atención más personalizada, te recomiendo contactarnos directamente: <a href="https://wa.me/5214779203776?text=Hola!%20Tengo%20una%20consulta%20💬" target="_blank">WhatsApp</a> o al 477-920-3776. ¡Estaremos encantados de ayudarte!`;
     }
@@ -1147,7 +1147,7 @@ function confirmAppointment() {
     const eventDate = document.getElementById('eventDate').value;
     const notes = document.getElementById('notes').value;
     
-    let whatsappMessage = `🗓️ *SOLICITUD DE CITA - FORO 7*%0A%0A`;
+    let whatsappMessage = `🗓️ *SOLICITUD DE CITA - FABIART*%0A%0A`;
     whatsappMessage += `👤 *Cliente:* ${clientName}%0A`;
     whatsappMessage += `📱 *Teléfono:* ${clientPhone}%0A`;
     whatsappMessage += `🎉 *Tipo de Evento:* ${getEventTypeName(eventType)}%0A%0A`;
@@ -1161,8 +1161,8 @@ function confirmAppointment() {
         whatsappMessage += `💬 *Comentarios:*%0A${notes}%0A%0A`;
     }
     
-    whatsappMessage += `¡Gracias por elegir Producciones Foro 7! 📸✨%0A%0A`;
-    whatsappMessage += `Enviado desde: www.foro7.com.mx`;
+    whatsappMessage += `¡Gracias por elegir fabiart! 📸✨%0A%0A`;
+    whatsappMessage += `Enviado desde: www.fabiart.invitados.org`;
     
     // Abrir WhatsApp
     const whatsappUrl = `https://wa.me/5214779203776?text=${whatsappMessage}`;

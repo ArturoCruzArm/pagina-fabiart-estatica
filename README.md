@@ -1,6 +1,6 @@
-# Producciones Foro 7 - Sitio Web Oficial
+# fabiart - Sitio Web Oficial
 
-Sitio web profesional para **Producciones Foro 7**, empresa especializada en servicios de fotografía y video para bodas y eventos sociales en León, Guanajuato, México.
+Sitio web profesional para **fabiart**, empresa especializada en servicios de fotografía y video para bodas y eventos sociales en León, Guanajuato, México.
 
 ## 🎯 Características
 
@@ -37,16 +37,16 @@ Sitio web profesional para **Producciones Foro 7**, empresa especializada en ser
 
 ## 📞 Información de Contacto
 
-- **Email**: contacto@foro7.com.mx
+- **Email**: fabiola.fabiart@gmail.com
 - **WhatsApp**: 477-920-3776
-- **Skype**: live:foro7.producciones
+- **Skype**: fabiola.fabiart@gmail.com
 - **Dirección**: Padilla 112, Chapalita, León, Gto.
 
 ## 🌐 Redes Sociales
 
-- **Facebook**: [Foro 7 Producciones](https://www.fb.com/foro7producciones)
+- **Facebook**: [fabiart Producciones](https://invitados.org/)
 - **Facebook**: [Forosiete](https://www.fb.com/forosiete)
-- **Vimeo**: [Producciones Foro 7](https://vimeo.com/produccionesforo7)
+- **Vimeo**: [fabiart](https://invitados.org/)
 
 ## 🚀 Despliegue
 
@@ -104,13 +104,13 @@ Este sitio está configurado para ser desplegado en **GitHub Pages**:
 
 ## 🔗 Enlaces Útiles
 
-- **Sitio Web**: [https://foro7.com.mx](https://foro7.com.mx)
+- **Sitio Web**: [https://fabiart.invitados.org](https://fabiart.invitados.org)
 - **WhatsApp**: [477-920-3776](https://wa.me/5214779203776)
-- **Facebook**: [Foro 7 Producciones](https://www.fb.com/foro7producciones)
-- **Vimeo**: [Canal de Videos](https://vimeo.com/produccionesforo7)
+- **Facebook**: [fabiart Producciones](https://invitados.org/)
+- **Vimeo**: [Canal de Videos](https://invitados.org/)
 
 ---
 
-**Producciones Foro 7** - "Capturamos tu historia, fotograma a fotograma"
+**fabiart** - "Capturamos tu historia, fotograma a fotograma"
 
 *Sitio web profesional creado con tecnologías modernas y optimizado para resultados* ✨
